@@ -1,4 +1,5 @@
 # Jamiroquai
+<img src="https://github.com/hugoBeltrame/DepotCoursInfo/blob/main/images/Jamiroquai-logo.png" alt="Jay Kay sur scène" width="300">
 
 Jamiroquai est un groupe britannique formé en 1992
 à Londres. Il est principalement associé au funk,
