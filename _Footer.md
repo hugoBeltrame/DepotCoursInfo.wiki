@@ -1,5 +1,5 @@
 # Jamiroquai
-<img src="https://github.com/hugoBeltrame/DepotCoursInfo/blob/main/images/Jamiroquai-logo.png" alt="Jay Kay sur scène" width="600">
+<img src="https://github.com/hugoBeltrame/DepotCoursInfo/blob/main/images/Jamiroquai-logo.png" alt="Jay Kay sur scène" width="450">
 
 Jamiroquai est un groupe britannique formé en 1992
 à Londres. Il est principalement associé au funk,
@@ -65,7 +65,6 @@ La composition du groupe a évolué depuis sa création.
 ## Discographie
 
 ### Albums studio
-  <img src="https://github.com/hugoBeltrame/DepotCoursInfo/blob/main/images/c04043af34b6a49091f3fc13ebf20d4f.jpg" alt="Jay Kay sur scène" width="600">
 - *Emergency on Planet Earth* (1993)
 - *The Return of the Space Cowboy* (1994)
 - *Travelling Without Moving* (1996)
@@ -75,6 +74,7 @@ La composition du groupe a évolué depuis sa création.
 - *Rock Dust Light Star* (2010)
 - *Automaton* (2017)
 
+<img src="https://github.com/hugoBeltrame/DepotCoursInfo/blob/main/images/c04043af34b6a49091f3fc13ebf20d4f.jpg" alt="Jay Kay sur scène" width="450">
 ## Chansons célèbres
 
 ### Virtual Insanity
