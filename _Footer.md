@@ -75,6 +75,7 @@ La composition du groupe a évolué depuis sa création.
 - *Automaton* (2017)
 
 <img src="https://github.com/hugoBeltrame/DepotCoursInfo/blob/main/images/c04043af34b6a49091f3fc13ebf20d4f.jpg" alt="Jay Kay sur scène" width="450">
+
 ## Chansons célèbres
 
 ### Virtual Insanity
