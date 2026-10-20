@@ -53,7 +53,7 @@ Jay Kay est le chanteur et le principal visage du groupe.
 Il est également connu pour ses tenues et ses couvre-chefs
 originaux sur scène.
 
-![Jay Kay en concert](https://raw.githubusercontent.com/TON_USER/TON_REPO/main/images/jay-kay.jpg)
+![Jay Kay en concert](https://raw.githubusercontent.com/TON_USER/TON_REPO/main/images/jay-https://raw.githubusercontent.com/TON_USER/TON_REPO/main/images/jay-kay.jpgkay.jpg)
 
 ### Les musiciens
 
