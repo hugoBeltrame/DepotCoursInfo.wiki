@@ -56,7 +56,7 @@ Jay Kay est le chanteur et le principal visage du groupe.
 Il est également connu pour ses tenues et ses couvre-chefs
 originaux sur scène.
 
-<img src="https://github.com/hugoBeltrame/DepotCoursInfo/blob/main/images/Jamiroquai_Portugal.jpg" alt="Jay Kay sur scène" width="300">
+<img src="https://github.com/hugoBeltrame/DepotCoursInfo/blob/main/images/Jamiroquai_Portugal.jpg" alt="Jay Kay sur scène" width="250">
 
 ### Les musiciens
 
@@ -64,7 +64,7 @@ Au fil des années, plusieurs musiciens ont participé
 aux enregistrements et aux tournées de Jamiroquai.
 La composition du groupe a évolué depuis sa création.
 
-<img src="https://github.com/hugoBeltrame/DepotCoursInfo/blob/main/images/sdmpbsw36zyfs6tmx68lobbrtnhi07x.png" alt="Jay Kay sur scène" width="500">
+<img src="https://github.com/hugoBeltrame/DepotCoursInfo/blob/main/images/sdmpbsw36zyfs6tmx68lobbrtnhi07x.png" alt="Jay Kay sur scène" width="600">
 
 ## Discographie
 
