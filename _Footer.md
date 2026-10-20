@@ -23,7 +23,7 @@ mêlant instruments traditionnels et sonorités électroniques.
 
 ### Formation du groupe
 
-<img src="https://github.com/hugoBeltrame/DepotCoursInfo/blob/main/images/unnamed.jpg" alt="Jay Kay sur scène" width="350">
+<img src="https://github.com/hugoBeltrame/DepotCoursInfo/blob/main/images/unnamed.jpg" alt="Jay Kay sur scène" width="300">
 
 Jamiroquai se forme à Londres en 1992 autour du chanteur
 Jay Kay. Le groupe s'inscrit dans le mouvement acid jazz,
@@ -64,7 +64,7 @@ Au fil des années, plusieurs musiciens ont participé
 aux enregistrements et aux tournées de Jamiroquai.
 La composition du groupe a évolué depuis sa création.
 
-<img src="https://github.com/hugoBeltrame/DepotCoursInfo/blob/main/images/sdmpbsw36zyfs6tmx68lobbrtnhi07x.png" alt="Jay Kay sur scène" width="300">
+<img src="https://github.com/hugoBeltrame/DepotCoursInfo/blob/main/images/sdmpbsw36zyfs6tmx68lobbrtnhi07x.png" alt="Jay Kay sur scène" width="500">
 
 ## Discographie
 
